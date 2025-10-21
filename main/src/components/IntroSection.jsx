@@ -1,0 +1,33 @@
+function IntroSection() {
+  return (
+    <div className="pt-20 px-6" id="intro">
+      <div className="container">
+        <div className="flex flex-col items-center justify-center">
+          <div className="ml-6 lg:mt-20">
+            <h1 className="text-4xl sm:text-6xl lg:text-7xl text-center tracking-wide">
+              Sürətli dəstək, ağıllı həllər,
+              <span className="bg-gradient-to-r from-red-500 to-red-800 text-transparent bg-clip-text">
+                {" "}
+                təhlükəsiz sistemlər
+              </span>
+            </h1>
+            <p className="mt-4 text-center text-lg text-neutral-400">
+              Effect ITC biznesinizi gələcəyə daşımaq üçün qabaqcıl İT həlləri
+              təqdim edir.
+            </p>
+            <div className="flex justify-center my-10">
+              <a
+                href="#about"
+                className="bg-gradient-to-r text-md font-semibold from-red-500 to-orange-800 py-3 px-4 mx-3 rounded-md"
+              >
+               Ətraflı
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default IntroSection;
